@@ -35,6 +35,7 @@ Guia completo para Windows 11: [docs/WSL2.md](docs/WSL2.md).
 | [docs/info.md](docs/info.md) | Folha de dados Tiny Tapeout (inglês) |
 | [docs/WSL2.md](docs/WSL2.md) | Instalação e utilização no Windows 11 + WSL2, submissão ao TT |
 | [docs/WOKWI.md](docs/WOKWI.md) | Investigação Wokwi e versão gráfica simplificada |
+| [docs/TESTES.md](docs/TESTES.md) | **Guia de testes** offline e online, explicado para principiantes |
 
 ## Estrutura
 
